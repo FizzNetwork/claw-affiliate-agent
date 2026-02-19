@@ -1,0 +1,2 @@
+# claw-affiliate-agent
+bot
