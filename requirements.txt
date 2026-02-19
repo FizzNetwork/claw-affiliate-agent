@@ -2,6 +2,5 @@ flask
 requests
 beautifulsoup4
 openai
-flask
 pytrends
-openai
+pandas
